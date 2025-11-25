@@ -14,4 +14,4 @@ public with sharing class CandidateModalController {
             LIMIT 50
         ];
     }
-}
+} //Peti ittjárt
